@@ -23,7 +23,7 @@ International University of Business Agriculture and Technology (IUBAT)
 | **Plant visited** | 149 MW heavy fuel oil (HFO) fired reciprocating engine power plant, 9 generating units, 11/132 kV substation |
 | **Focus areas** | Reciprocating engine generation, engine cooling and starting systems, fuel handling, exhaust heat recovery, 11 kV switchgear, 132 kV substation, protection, SCADA |
 
-> **Full report:** [Report_Industrial_Visit.pdf](Report_Industrial_Visit.pdf)
+> **Full report:** [Report_Industrial_Visit.pdf](Report_Summit_Power_Industrial _Visit.pdf)
 
 ---
 
