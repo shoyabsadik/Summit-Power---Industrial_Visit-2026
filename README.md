@@ -582,7 +582,7 @@ Sincere gratitude to **Engr. Md Abul Bashar**, instructor of Power Systems Analy
 B.Sc. in Electrical and Electronic Engineering, IUBAT  
 Founder and CEO, Pico Robotics
 
-[LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE) · [Website](https://picorobotics.shop) · [WhatsApp](https://wa.me/YOUR-WHATSAPP-NUMBER) · [GitHub](https://github.com/shoyabsadik)
+[LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE) · [Portfolio](https://shoyabsadik.github.io) · [WhatsApp](https://wa.me/8801575317604) · [GitHub](https://github.com/shoyabsadik)
 
 *Learning • Exploring • Connecting*
 
